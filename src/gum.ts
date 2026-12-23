@@ -2,10 +2,11 @@ import { available, Evaluator, make_request, render_element } from '@gum-jsx/cor
 import type { Size, TextRenderMode } from '@gum-jsx/core'
 import * as math from '@gum-jsx/math'
 import * as maps from '@gum-jsx/maps'
+import * as net from '@gum-jsx/net'
 import { loadTextFonts } from './fonts'
 
 const DEFAULT_CANVAS: Size = Object.freeze({ width: 640, height: 480 })
-const evaluator = new Evaluator({ scope: { ...math, ...maps } })
+const evaluator = new Evaluator({ scope: { ...math, ...maps, ...net } })
 const fonts = math.createMathFonts()
 let fontsReady: Promise<void> | undefined
 

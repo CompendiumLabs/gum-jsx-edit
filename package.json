@@ -15,6 +15,7 @@
     "@gum-jsx/core": "2.1.0",
     "@gum-jsx/math": "2.1.0",
     "@gum-jsx/maps": "2.1.0",
+    "@gum-jsx/net": "2.1.0",
     "@uiw/react-codemirror": "^4.25.11",
     "react": "^19.3.0",
     "react-dom": "^19.3.0"
